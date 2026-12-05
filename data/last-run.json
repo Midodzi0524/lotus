@@ -1,126 +1,123 @@
 {
-  "lastRunAt": "2026-12-04T06:09:08.522Z",
+  "lastRunAt": "2026-12-05T14:25:15.649Z",
   "status": "success",
-  "publishedEdition": "2026-12-04",
+  "publishedEdition": "2026-12-05",
   "sources": [
     {
       "sourceKey": "ycombinator",
       "name": "Y Combinator",
       "status": "ok",
       "itemsCount": 20,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z"
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z"
     },
     {
       "sourceKey": "producthunt",
       "name": "Product Hunt",
       "status": "ok",
       "itemsCount": 20,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z"
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z"
     },
     {
       "sourceKey": "techcrunch",
       "name": "TechCrunch",
       "status": "ok",
       "itemsCount": 20,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z"
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z"
     },
     {
       "sourceKey": "crunchbase",
       "name": "Crunchbase News",
-      "status": "error",
-      "itemsCount": 0,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z",
-      "notes": "HTTP 403 Forbidden"
+      "status": "ok",
+      "itemsCount": 10,
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z"
     },
     {
       "sourceKey": "trendhunter",
       "name": "Trend Hunter",
       "status": "ok",
       "itemsCount": 20,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z"
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z"
     },
     {
       "sourceKey": "eustartups",
       "name": "EU-Startups",
-      "status": "ok",
-      "itemsCount": 10,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z"
+      "status": "error",
+      "itemsCount": 0,
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z",
+      "notes": "HTTP 403 Forbidden"
     },
     {
       "sourceKey": "springwise",
       "name": "Springwise",
-      "status": "error",
+      "status": "partial",
       "itemsCount": 0,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z",
-      "notes": "HTTP 500 Internal Server Error"
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z"
     },
     {
       "sourceKey": "explodingtopics",
       "name": "Exploding Topics",
       "status": "error",
       "itemsCount": 0,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z",
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z",
       "notes": "HTTP 404 Not Found"
     },
     {
       "sourceKey": "finextra",
       "name": "Finextra",
-      "status": "error",
-      "itemsCount": 0,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z",
-      "notes": "HTTP 403 Forbidden"
+      "status": "ok",
+      "itemsCount": 20,
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z"
     },
     {
       "sourceKey": "sifted",
       "name": "Sifted",
       "status": "ok",
       "itemsCount": 20,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z"
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z"
     },
     {
       "sourceKey": "fintechfutures",
       "name": "FinTech Futures",
       "status": "error",
       "itemsCount": 0,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z",
-      "notes": "HTTP 404 Not Found"
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z",
+      "notes": "HTTP 403 Forbidden"
     },
     {
       "sourceKey": "techcabal",
       "name": "TechCabal",
       "status": "ok",
       "itemsCount": 10,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z"
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z"
     },
     {
       "sourceKey": "disruptafrica",
       "name": "Disrupt Africa",
       "status": "ok",
       "itemsCount": 10,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z"
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z"
     },
     {
       "sourceKey": "techpoint",
       "name": "Techpoint Africa",
       "status": "error",
       "itemsCount": 0,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z",
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z",
       "notes": "HTTP 403 Forbidden"
     },
     {
       "sourceKey": "techfocus24",
       "name": "Techfocus24",
-      "status": "error",
-      "itemsCount": 0,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z",
-      "notes": "HTTP 415 Unsupported Media Type"
+      "status": "ok",
+      "itemsCount": 10,
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z"
     },
     {
       "sourceKey": "ghanaweb_business",
       "name": "GhanaWeb Business & Tech",
       "status": "error",
       "itemsCount": 0,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z",
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z",
       "notes": "HTTP 404 Not Found"
     },
     {
@@ -128,99 +125,98 @@
       "name": "Banking Dive",
       "status": "ok",
       "itemsCount": 10,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z"
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z"
     },
     {
       "sourceKey": "paymentsdive",
       "name": "Payments Dive",
       "status": "ok",
       "itemsCount": 10,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z"
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z"
     },
     {
       "sourceKey": "americanbanker",
       "name": "American Banker",
       "status": "partial",
       "itemsCount": 0,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z"
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z"
     },
     {
       "sourceKey": "financialbrand",
       "name": "The Financial Brand",
       "status": "partial",
       "itemsCount": 0,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z"
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z"
     },
     {
       "sourceKey": "finovate",
       "name": "Finovate",
       "status": "ok",
       "itemsCount": 12,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z"
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z"
     },
     {
       "sourceKey": "fintechtimes",
       "name": "The Fintech Times",
       "status": "ok",
       "itemsCount": 10,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z"
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z"
     },
     {
       "sourceKey": "pymnts",
       "name": "PYMNTS",
       "status": "ok",
       "itemsCount": 10,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z"
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z"
     },
     {
       "sourceKey": "tearsheet",
       "name": "Tearsheet",
       "status": "ok",
       "itemsCount": 10,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z"
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z"
     },
     {
       "sourceKey": "techcrunch_fintech",
       "name": "TechCrunch Fintech",
       "status": "ok",
       "itemsCount": 20,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z"
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z"
     },
     {
       "sourceKey": "nfcw",
       "name": "NFCW",
-      "status": "error",
-      "itemsCount": 0,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z",
-      "notes": "HTTP 415 Unsupported Media Type"
+      "status": "ok",
+      "itemsCount": 10,
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z"
     },
     {
       "sourceKey": "ledgerinsights",
       "name": "Ledger Insights",
       "status": "ok",
       "itemsCount": 1,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z"
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z"
     },
     {
       "sourceKey": "paymentsafrika",
       "name": "Payments Afrika",
       "status": "ok",
       "itemsCount": 10,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z"
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z"
     },
     {
       "sourceKey": "theverge",
       "name": "The Verge",
       "status": "ok",
       "itemsCount": 10,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z"
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z"
     },
     {
       "sourceKey": "venturebeat",
       "name": "VentureBeat",
       "status": "error",
       "itemsCount": 0,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z",
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z",
       "notes": "HTTP 429 Too Many Requests"
     },
     {
@@ -228,56 +224,56 @@
       "name": "Ars Technica",
       "status": "ok",
       "itemsCount": 20,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z"
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z"
     },
     {
       "sourceKey": "wired",
       "name": "WIRED",
       "status": "ok",
       "itemsCount": 20,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z"
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z"
     },
     {
       "sourceKey": "restofworld",
       "name": "Rest of World",
       "status": "ok",
       "itemsCount": 12,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z"
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z"
     },
     {
       "sourceKey": "fed_press",
       "name": "Federal Reserve Press Releases",
       "status": "ok",
       "itemsCount": 20,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z"
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z"
     },
     {
       "sourceKey": "boe_news",
       "name": "Bank of England News",
       "status": "ok",
       "itemsCount": 20,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z"
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z"
     },
     {
       "sourceKey": "ecb_press",
       "name": "European Central Bank Press",
       "status": "ok",
       "itemsCount": 15,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z"
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z"
     },
     {
       "sourceKey": "fca_news",
       "name": "FCA News",
       "status": "ok",
       "itemsCount": 20,
-      "lastFetchedAt": "2026-12-04T05:49:44.157Z"
+      "lastFetchedAt": "2026-12-05T14:09:03.072Z"
     }
   ],
   "sourcesPolled": 37,
-  "sourcesSuccessful": 25,
-  "totalItemsCollected": 360,
-  "deduplicatedItems": 360,
-  "selectedItems": 20,
-  "runDurationSeconds": 1167,
+  "sourcesSuccessful": 28,
+  "totalItemsCollected": 400,
+  "deduplicatedItems": 400,
+  "selectedItems": 14,
+  "runDurationSeconds": 976,
   "note": "Published from live sources."
 }
