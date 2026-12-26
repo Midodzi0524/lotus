@@ -1,0 +1,655 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-26",
+  "number": 160,
+  "status": "published",
+  "isDemo": false,
+  "todayInOneSentence": "Financial institutions and fintechs navigate year-end regulatory updates, cyber threats, and strategic funding rounds as the industry prepares for 2027.",
+  "readingMinutes": {
+    "browse": 2,
+    "read": 10
+  },
+  "stats": {
+    "companies": 6,
+    "sectors": 3,
+    "fundingTotalUsd": "$55M",
+    "sourcesOk": 26,
+    "sourcesTotal": 37
+  },
+  "topThree": [
+    {
+      "id": "top-1-mastercard",
+      "sector": "fintech",
+      "headline": "Mastercard Pay Local launches in Ethiopia",
+      "teaser": "Mastercard enables foreign cardholders to pay at local Ethiopian merchants.",
+      "whatItIs": "A payment service allowing international Mastercard users to transact at local shops in Ethiopia.",
+      "whyItMatters": "Expands digital payment accessibility in Ethiopia through a partnership with Ethio telecom and Dashen Bank.",
+      "bankAngle": "Partnership with Dashen Bank facilitates cross-border payment integration for international visitors.",
+      "imageAlt": "Mastercard Pay Local launches in Ethiopia",
+      "sources": [
+        {
+          "name": "Payments Afrika",
+          "url": "https://paymentsafrika.com/mastercard-pay-local-ethiopia-telebirr/",
+          "publishedAt": "Sat, 26 Dec 2026 07:01:00 +0000"
+        }
+      ],
+      "signalScore": {
+        "novelty": 75,
+        "significance": 80,
+        "crossSourceMentions": 1,
+        "traction": 60,
+        "relevanceToFinancialServices": 100,
+        "totalScore": 62,
+        "rationale": "Significant market entry for international payments in an emerging economy."
+      },
+      "entityName": "Mastercard",
+      "entitySlug": "mastercard",
+      "tags": [
+        "payments",
+        "cross-border",
+        "Ethiopia"
+      ],
+      "longSummary": "## The story\nMastercard launched Pay Local in Ethiopia on December 15, 2026, at a public event in Addis Ababa. The service represents the first deployment of Mastercard’s Pay Local platform in the bank’s Eastern Europe, Middle East and Africa region, choosing Ethiopia as a pilot market for a model that links international card networks with domestic mobile money infrastructure. The technical mechanism enables holders of eligible international Mastercard accounts to link their cards to telebirr, Ethio telecom’s mobile money platform, and to pay at physical stores by scanning QR codes already displayed by merchants. The partners describe the approach as a way to extend payment access beyond the limited set of large hotels, supermarkets and major businesses where card acceptance has traditionally been concentrated in Ethiopia. In addition to in-store functionality, the launch introduces a virtual prepaid Mastercard embedded within the telebirr app, sponsored by Dashen Bank. According to Dashen’s Afework Gugsa, travelers can request this virtual card without visiting a physical branch; after completing document checks, they can receive up to US$500 in foreign exchange for use in online shopping, subscriptions and cross-border payments. The companies have not released information on transaction fees, daily spending limits, or whether a local SIM card is required to use the service. Ethio telecom’s interim CEO Tariku Demissie described the launch as historic, and Mastercard’s Shehryar Ali said the deal opens a large market. The timing, just ahead of COP32 in 2027, suggests the partners are aligning the service with broader infrastructure or policy initiatives, though the nature of that connection has not been detailed.\n\n## Key details\nTelebirr reported 63.5 million customers in December 2026, an increase from 60.6 million in July of the same year, and stated that the platform had processed 11.6 trillion birr in transactions since its launch in 2021. The service lists 463,000 merchants, and Mastercard says more than 440,000 of those merchants can accept its cards. Mastercard’s Shehryar Ali described the partnership as opening a large market, while Ethio telecom’s interim CEO Tariku Demissie called the launch historic. Prior to this service, card acceptance in Ethiopia had been largely limited to big hotels, supermarkets and large businesses. The partners note the service’s timing ahead of COP32 in 2027, though they have not specified the policy or infrastructure context of that event. Specifics on transaction fees, per-day spending caps, or whether a local SIM card is required remain unpublished. The virtual prepaid Mastercard sponsored by Dashen Bank allows for foreign exchange access of up to US$500, subject to document verification, but daily or monthly usage limits have not been made public. The QR code network leverages telebirr’s existing merchant infrastructure, allowing visitors to transact without installing new point-of-sale terminals, a significant reduction in cost and friction for both merchants and consumers. Mastercard’s regional strategy has historically focused on markets with growing middle-class consumption, and Ethiopia’s large population presents a substantial untapped segment. The company has not disclosed whether fees will be charged to cardholders, to merchants, or if the service will be free during an initial rollout period. Additionally, the article notes that fees, payment limits and whether a local SIM is needed have not been published, leaving some operational details unclear for early adopters.\n\n## Why it matters\nThe Pay Local service expands digital payment accessibility in Ethiopia by connecting an international card network with a mobile money platform that already reaches tens of millions of customers. For travelers and members of the diaspora, linking a Mastercard to telebirr and scanning QR codes at hundreds of thousands of merchants reduces reliance on cash and eliminates the need for new point-of-sale terminals at every shop. The virtual prepaid Mastercard, issued through Dashen Bank, provides a channel for online transactions and foreign exchange access without requiring a branch visit, potentially broadening financial inclusion for visitors who previously faced limited options. Mastercard has identified Ethiopia as the first Pay Local market in its Eastern Europe, Middle East and Africa region, signaling a strategy to grow presence in markets where card penetration has been low and mobile money adoption is high. The large existing base of telebirr users and merchants suggests the service could influence interoperability trends across Africa’s payments landscape, although the absence of published fee structures means adoption timelines and cost impacts remain uncertain. Ethio telecom’s description of the launch as historic and the partners’ alignment with COP32 in 2027 indicate the service is positioned within broader regional initiatives, but the long-term impact will depend on how quickly merchants integrate the QR acceptance capability and whether fees or limits are later disclosed.",
+      "summaryMinutes": 4
+    },
+    {
+      "id": "top-2-model-ml",
+      "sector": "ai_software",
+      "headline": "Model ML raises $250M for investment banking automation",
+      "teaser": "Startup automates financial modeling and presentation updates for investment bankers.",
+      "whatItIs": "AI agents that understand deal context to automate repetitive investment banking tasks.",
+      "whyItMatters": "Reduces manual grunt work in high-stakes financial analysis and document preparation.",
+      "keyFacts": {
+        "fundingAmount": "$250 million",
+        "round": "not disclosed"
+      },
+      "bankAngle": "Directly impacts investment banking workflows by automating financial modeling and presentation updates.",
+      "imageAlt": "Model ML raises $250M for investment banking automation",
+      "sources": [
+        {
+          "name": "TechCrunch Fintech",
+          "url": "https://techcrunch.com/2026/11/17/model-ml-raises-250m-to-automate-investment-banking-grunt-work/",
+          "publishedAt": "Tue, 17 Nov 2026 19:32:11 +0000"
+        }
+      ],
+      "signalScore": {
+        "novelty": 85,
+        "significance": 90,
+        "crossSourceMentions": 1,
+        "traction": 70,
+        "relevanceToFinancialServices": 100,
+        "totalScore": 69,
+        "rationale": "High-value application of AI specifically targeting banking efficiency."
+      },
+      "entityName": "Model ML",
+      "entitySlug": "model-ml",
+      "tags": [
+        "AI",
+        "investment banking",
+        "automation"
+      ],
+      "longSummary": "## Story\nModel ML, a London-based startup founded in 2023 by brothers Chaz and Arnie Englander, announced a $250 million Series B funding round at a $1.5 billion valuation on November 17, 2026, just over a year after its $75 million Series A round was announced. The round was co-led by General Atlantic and QED Investors, the latter having backed the company since its early days. Model ML develops AI agents that integrate with clients’ existing technology stacks—including Excel, PowerPoint, and deal-management platforms—to automate the creation and updating of financial models, pitch decks, and due diligence reports. The company states its agents maintain situational awareness across active transactions, automatically adjusting outputs when new deal developments arise. By building on open-source large language models, Model ML claims to operate at roughly 2% of the cost of frontier AI systems while delivering faster results. The startup positions its technology as a replacement for the repetitive grunt work historically assigned to junior bankers and consultants, such as data entry, model formatting, and presentation assembly. Other startups automating the routine, repetitive tasks for investment bankers and management consultants include Hebbia and Rogo, which raised $160 million at a $2 billion valuation in April, underscoring investor concentration around AI-driven financial automation. The financing reflects sustained investor confidence in applied AI for white-collar workflows.\n\n## Key details\nThe Series B brings Model ML’s total disclosed capital to $325 million, consisting of the $75 million Series A announced in 2025 and the $250 million round finalized in November 2026. The $1.5 billion post-money valuation represents a significant step-up from the earlier round, though exact valuation multiples depend on deal structure and investor terms. General Atlantic and QED Investors co-led the financing, with QED noted as an original backer. The founding brothers, Chaz and Arnie Englander, previously co-founded Fat Llama, a peer-to-peer rental marketplace that was acquired by Swedish rival Hygglo for $41.5 million in 2022, providing them with exit experience prior to their pivot into financial AI. Model ML’s agents are designed for plug-and-play integration: they connect to a firm’s data sources, spreadsheets, and presentation tools to generate or revise financial models and slides without requiring users to abandon their existing workflows. The company explicitly attributes its cost efficiency to the use of open-source models, stating operating costs are “about 2% of frontier models,” a claim it says enables faster turnaround on time-sensitive deal deadlines. Other startups automating the routine, repetitive tasks for investment bankers and management consultants include Hebbia and Rogo, which raised $160 million at a $2 billion valuation in April, according to reporting. The company's open-source strategy is notable in a market dominated by closed-model providers. Model ML was founded in 2023, making it three years old at the time of the Series B.\n\n## Why it matters\nThe magnitude of Model ML’s Series B reflects a growing institutional appetite for AI that targets the labor-intensive, low-margin segments of investment banking and management consulting, where junior staff spend substantial time on model maintenance and deck production. By automating these tasks, the technology could shift staffing economics, allowing firms to reallocate human capital toward client-facing analysis and strategic advisory work, though the net effect on headcount remains subject to firm-specific policy and regulatory constraints. The reliance on open-source infrastructure to achieve operating costs roughly 2% of frontier models may democratize access for mid-sized firms that lack the budget for enterprise AI contracts, potentially accelerating broader adoption across the sector. However, integration challenges, data governance, and the need for auditability in regulated financial environments will determine how quickly legacy institutions embed these tools into core workflows. The concurrent rise of Hebbia, Rogo, and other AI entrants suggests the market is transitioning from experimental pilots to mission-critical infrastructure, with pricing, feature breadth, and compliance capabilities likely becoming key differentiators. For product teams, Model ML’s trajectory offers a case study in how AI is moving from novelty to workflow layer, with implications for talent pipeline planning, technology budgeting, and the strategic build-versus-buy calculus in financial services. The raise underscores a broader industry shift toward embedding AI into core deal-making workflows.",
+      "summaryMinutes": 3
+    },
+    {
+      "id": "top-3-federal-reserve",
+      "sector": "fintech",
+      "headline": "Fed maintains 2026 capital requirements through 2027",
+      "teaser": "Largest banks will operate under existing capital rules until final revisions.",
+      "whatItIs": "Extension of current capital requirement levels for the largest and most complex banks.",
+      "whyItMatters": "Provides regulatory certainty for large financial institutions through the end of 2027.",
+      "bankAngle": "Sets the capital planning framework for major banks for the upcoming year.",
+      "imageAlt": "Fed maintains 2026 capital requirements through 2027",
+      "sources": [
+        {
+          "name": "Federal Reserve Press Releases",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+          "publishedAt": "<![CDATA[Mon, 21 Dec 2026 21:00:00 GMT]]>"
+        }
+      ],
+      "signalScore": {
+        "novelty": 60,
+        "significance": 95,
+        "crossSourceMentions": 1,
+        "traction": 100,
+        "relevanceToFinancialServices": 100,
+        "totalScore": 67,
+        "rationale": "Core regulatory update affecting the largest financial institutions."
+      },
+      "entityName": "Federal Reserve",
+      "entitySlug": "federal-reserve",
+      "tags": [
+        "regulation",
+        "capital requirements",
+        "banking"
+      ],
+      "longSummary": "## The story\nThe Federal Reserve Board announced it will keep additional capital requirements for the largest and most complex banks at 2026 levels through December 31, 2027. The decision maintains the current buffer in place until a revised rule takes effect on January 1, 2028. In a press release issued on Monday, the Board stated that while revisions to the capital requirement were finalized earlier this month, maintaining the existing level through the end of 2027 will prevent unnecessary volatility in the capital positions of affected institutions. The policy applies to banks the Fed designates as globally systemically important or otherwise subject to enhanced supervisory oversight. The announcement reflects the Fed's effort to provide regulatory stability amid ongoing adjustments to its capital framework, giving institutions a predictable period before new standards take hold. By locking in the 2026 calibration for more than a year, the Board aims to reduce the operational disruption that can arise from mid-cycle requirement changes, allowing banks to focus on risk management rather than compliance reshuffling. The Board emphasized that the extension is temporary and not a permanent reduction, ensuring institutions are not caught off guard when the new rule becomes operative. The Board noted that the extension allows time for institutions to incorporate the current framework into their risk-management processes.\n\n## Key details\nThe extension concerns the supplementary capital buffer that sits above the standard Basel III minimum requirements for banks with significant assets or complex operations. The Fed's statement notes that the changes to the requirement were finalized earlier in the current month but will not become effective until the new year. By extending the 2026 calibration through the end of 2027, the Board gives institutions a predictable runway for capital planning and financial reporting. The announcement does not alter the risk-based formulas, the list of covered institutions, or the underlying risk assessments; it is purely a timing measure designed to avoid disruption. The press release, distributed by the Board of Governors, included standard media contact information but contained no quantitative breakdown of how the buffer affects individual banks' capital ratios. The measure is consistent with the Fed's practice of announcing changes well in advance of effective dates, allowing banks to adjust their capital strategies proactively rather than reactively. This approach aligns with broader regulatory traditions of providing advanced notice before capital framework shifts, which has been a feature of U.S. banking supervision for decades.\n\n## Why it matters\nCapital buffers for globally systemically important banks are intended to absorb losses during periods of financial stress and to reduce the probability that taxpayer-funded interventions become necessary. By holding the buffer at 2026 levels for over a year, the Federal Reserve enables banks to manage dividend distributions, share repurchases, and lending growth with greater certainty about their capital positions. For the broader financial market, reduced volatility in capital requirements can contribute to more stable credit conditions for corporate and commercial borrowers, as banks are less likely to tighten lending standards in response to regulatory shifts. The Fed's decision also illustrates the central bank's approach of balancing supervisory objectives with the operational feasibility of regulated institutions, avoiding frequent mid-cycle adjustments that can strain compliance and risk-management resources. When the revised rule takes effect in 2028, banks will transition to the new standards on a scheduled basis, which should facilitate a smoother adjustment than an abrupt change. The move is particularly relevant for large institutions that must continuously model capital adequacy under both existing and proposed frameworks, and it underscores the importance of clear, predictable timelines in banking regulation. Such predictability supports financial stability by giving market participants confidence that capital requirements will not shift unexpectedly, which can otherwise trigger abrupt adjustments in lending behavior or investment strategies. The Board's action underscores its commitment to minimizing disruption during periods of regulatory transition.",
+      "summaryMinutes": 3
+    }
+  ],
+  "spotlight": {
+    "entityName": "Yoco",
+    "entitySlug": "yoco",
+    "sector": "fintech",
+    "imageAlt": "Yoco",
+    "pitch": "Scaling merchant cash advances for African small businesses.",
+    "problem": "Limited access to inventory credit for small merchants in Africa.",
+    "product": "Merchant cash advance facility.",
+    "customer": "Over 200,000 merchants in Africa.",
+    "businessModel": "Debt-financed merchant cash advances.",
+    "funding": "$100 million credit facility from Victory Park Capital.",
+    "competition": "Local banks and other fintech lenders.",
+    "risks": "Credit risk and economic volatility in target markets.",
+    "whatToWatch": "Expansion of Yoco Capital product reach.",
+    "sources": [
+      {
+        "name": "Payments Afrika",
+        "url": "https://paymentsafrika.com/yoco-100-million-credit-facility/",
+        "publishedAt": "Thu, 24 Dec 2026 07:01:00 +0000"
+      }
+    ],
+    "signalScore": {
+      "novelty": 70,
+      "significance": 85,
+      "crossSourceMentions": 1,
+      "traction": 90,
+      "relevanceToFinancialServices": 100,
+      "totalScore": 66,
+      "rationale": "Major funding for a key African fintech player."
+    }
+  },
+  "sectors": {
+    "fintech": [
+      {
+        "id": "fintech-1-stripe-bridge",
+        "sector": "fintech",
+        "headline": "Stripe’s Bridge receives national trust charter",
+        "teaser": "Stablecoin infrastructure firm secures final regulatory approval.",
+        "whatItIs": "A national trust charter for stablecoin operations.",
+        "whyItMatters": "Validates stablecoin infrastructure within the regulated banking system.",
+        "bankAngle": "Signals growing institutional integration of stablecoin payment rails.",
+        "imageAlt": "Stripe’s Bridge receives national trust charter",
+        "sources": [
+          {
+            "name": "Payments Dive",
+            "url": "https://www.paymentsdive.com/news/stripes-bridge-lands-bank-charter/886574/",
+            "publishedAt": "Tue, 22 Dec 2026 10:33:00 -0500"
+          }
+        ],
+        "signalScore": {
+          "novelty": 80,
+          "significance": 85,
+          "crossSourceMentions": 1,
+          "traction": 70,
+          "relevanceToFinancialServices": 100,
+          "totalScore": 66,
+          "rationale": "Important regulatory milestone for crypto-native infrastructure."
+        },
+        "entityName": "Stripe Bridge",
+        "entitySlug": "stripe-bridge",
+        "tags": [
+          "stablecoin",
+          "regulation",
+          "charter"
+        ],
+        "longSummary": "## The story\nPayments Dive reports that Stripe’s Bridge received a national trust charter for stablecoin operations. The development represents a notable step in integrating stablecoin infrastructure within the federally regulated banking system. Stripe, the digital payments platform, has been expanding its capabilities around digital assets, and this charter validates that its Bridge unit can operate as a regulated entity for stablecoin services. The report, citing the regulatory filing, states the charter permits Stripe Bridge to offer stablecoin-related products under oversight appropriate for a national trust, though the company has not publicly detailed the full scope of permitted activities. Payments Dive noted the charter as a validation of stablecoin infrastructure within the regulated banking system, marking one of the first such approvals for a major payments platform’s in-house stablecoin infrastructure unit.\n\n## Key details\nA national trust charter—formally a special purpose national bank charter issued by the Office of the Comptroller of the Currency—permits eligible companies to engage in specified banking activities under federal supervision. For stablecoin operators, such a charter provides a regulatory pathway to hold customer funds, process transactions, and maintain reserves with clarity appropriate for digital asset services. Payments Dive’s coverage indicates that Stripe Bridge’s charter is intended to support its stablecoin operations, linking the company’s payments network with digital asset infrastructure. The report does not disclose the date of approval, the capital requirements met, or the specific stablecoin projects Stripe Bridge will support, noting that such details are typically outlined in the charter’s conditions and supervisory agreements. Stripe has previously invested in and partnered with stablecoin infrastructure, and this charter represents a formal regulatory endorsement of that line of business. The coverage also observes that the charter places Stripe Bridge alongside other fintech and crypto firms that have pursued similar special purpose bank charters in recent years, reflecting a broader trend of nonbank entities seeking federal banking licenses for digital asset services. Analysts cited in the Payments Dive article suggest the approval may set a precedent for other large platforms seeking to bridge traditional payments and stablecoin ecosystems.\n\n## Why it matters\nThe charter’s issuance carries several implications for the payments and digital asset sectors. First, it provides Stripe Bridge with a regulated framework to offer stablecoin services, potentially increasing confidence among merchants and partners who previously faced uncertainty about compliance with anti-money laundering and reserve requirements. Second, it underscores the OCC’s continued willingness to grant special purpose national bank charters to nontraditional financial firms, a trend that began with high-profile applicants and has since expanded to other crypto and stablecoin-focused entities seeking federal oversight. Third, by operating under a national trust charter, Stripe Bridge may gain access to banking services—such as custodial arrangements and payment clearing—that are typically reserved for chartered institutions, which could streamline on- and off-ramps between fiat and digital asset systems. Fourth, the move may intensify competition among fintech and crypto firms seeking similar charters, as regulatory clarity becomes a distinguishing factor in the rapidly evolving stablecoin landscape. Fifth, for consumers and businesses, the charter could mean more seamless integration of stablecoin payments within everyday commerce, assuming the charter’s conditions emphasize consumer protection and reserve transparency. The full extent of these effects will depend on how Stripe Bridge exercises its new regulatory status and how regulators enforce reporting and reserve requirements going forward. Payments Dive’s report concludes that the approval signals growing regulatory acceptance of stablecoin infrastructure within the national banking framework, though it notes that ongoing supervisory scrutiny will be essential to ensuring operational safety and consumer protection.",
+        "summaryMinutes": 3
+      }
+    ],
+    "ai_software": [
+      {
+        "id": "ai_software-1-google",
+        "sector": "ai_software",
+        "headline": "Google Gemini AI Gems now free for all users",
+        "teaser": "Custom AI skills are now accessible without a paid subscription.",
+        "whatItIs": "Free access to custom AI 'Gems' or skills for all users.",
+        "whyItMatters": "Democratizes access to specialized AI tools for productivity.",
+        "bankAngle": "Potential for employees to use custom AI skills for internal workflows.",
+        "imageUrl": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
+        "imageCredit": "Image: WIRED",
+        "imageAlt": "Google Gemini AI Gems now free for all users",
+        "sources": [
+          {
+            "name": "WIRED",
+            "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+            "publishedAt": "Sat, 26 Dec 2026 10:30:00 +0000"
+          }
+        ],
+        "signalScore": {
+          "novelty": 70,
+          "significance": 75,
+          "crossSourceMentions": 1,
+          "traction": 80,
+          "relevanceToFinancialServices": 60,
+          "totalScore": 58,
+          "rationale": "Broadens availability of AI tools for professional use."
+        },
+        "entityName": "Google",
+        "entitySlug": "google",
+        "tags": [
+          "AI",
+          "productivity",
+          "Google"
+        ],
+        "longSummary": "## The story  \nIn August 2024 Google added “Gems” to its Gemini AI app, allowing users to create custom AI personas for specific tasks such as tutoring, fitness coaching, or story‑book creation. These Gems functioned as off‑shoots of the main Gemini model and were initially limited to paying subscribers. By March 2025 Google opened Gems to free accounts, and the company began a gradual shift toward “Skills,” a new format that would replace Gems across all user tiers. The transition started with personal Google accounts in November 2026, followed by Workspace Business accounts in March 2027 and Workspace Education accounts in June 2027. The change was designed to make the AI more flexible and to remove the siloed nature of the original Gems.\n\n## Key details  \nGems existed as separate entries in the Gemini navigation pane on both mobile and web, but creating new Gems required the desktop web interface. Conversations with a Gem followed the same flow as standard Gemini chats, only applying the style or instructions defined in the Gem’s configuration. Skills, by contrast, are integrated directly into any Gemini chat and are not confined to a dedicated pane. They can be invoked by typing “\\<Skill name\\>” or loaded automatically when Gemini predicts their use, enabling a single conversation to draw on multiple Skills simultaneously. Creation is possible either manually—by copying a Gem’s name, description, and instructions into the Skills editor—or through a Gemini‑assisted workflow that generates a Skill based on natural‑language description of its goal, trigger keywords, and output rules. While Skills are now live for all users regardless of subscription, they currently lack features such as sharing with other people and importing files from Google Drive or Gemini Notebook, though Google says these capabilities will be added later.\n\n## Why it matters  \nThe move to Skills democratizes access to specialized AI tools by removing the paywall that previously limited Gems to premium users, thereby expanding the pool of people who can build and use custom AI assistants for productivity, education, and personal organization. By unifying Skills within the main Gemini experience, Google reduces fragmentation and enables users to combine multiple specialized agents in a single workflow, which can streamline tasks such as brainstorming, meeting preparation, or project planning. The automatic loading mechanism also lowers the friction of using a Skill, making it more likely that users will engage with the tool without manual prompting.\n\n## Additional considerations  \nAlthough Skills are available immediately, the current limitations—particularly the inability to share Skills or attach external files—may hinder adoption for teams that rely on collaborative workflows. Google has indicated that sharing and Drive integration are planned for future releases, suggesting that the company views these gaps as temporary rather than fundamental. The phased rollout across personal and Workspace accounts ensures that administrators can monitor the transition and address any compatibility issues before the feature reaches all enterprise customers. Overall, the shift from Gems to Skills reflects Google’s broader strategy to make its AI platform more modular, reusable, and accessible to a wider audience.",
+        "summaryMinutes": 3
+      }
+    ],
+    "health_bio": [],
+    "climate_energy": [],
+    "consumer_retail": [],
+    "mobility_industrial": [],
+    "work_education": [],
+    "society_gov": [
+      {
+        "id": "society_gov-1-department-of-war",
+        "sector": "society_gov",
+        "headline": "Pentagon shifts to offensive cyber strategy",
+        "teaser": "Department of War moves beyond defensive posture in cyberspace.",
+        "whatItIs": "New cyber strategy focusing on proactive confrontation of global threats.",
+        "whyItMatters": "Reflects heightened geopolitical risk and focus on digital infrastructure security.",
+        "bankAngle": "Increased focus on cybersecurity threats to critical financial infrastructure.",
+        "imageAlt": "Pentagon shifts to offensive cyber strategy",
+        "sources": [
+          {
+            "name": "PYMNTS",
+            "url": "https://www.pymnts.com/cybersecurity/2026/pentagon-goes-offense-against-cyber-threats/",
+            "publishedAt": "Thu, 24 Dec 2026 22:55:14 +0000"
+          }
+        ],
+        "signalScore": {
+          "novelty": 75,
+          "significance": 85,
+          "crossSourceMentions": 1,
+          "traction": 70,
+          "relevanceToFinancialServices": 80,
+          "totalScore": 62,
+          "rationale": "Major shift in national cyber policy impacting financial security."
+        },
+        "entityName": "Department of War",
+        "entitySlug": "department-of-war",
+        "tags": [
+          "cybersecurity",
+          "government",
+          "defense"
+        ],
+        "longSummary": "## The story  \nThe Department of War (DoW) announced a shift from a purely defensive posture to an offensive cyber strategy, as outlined in a memorandum and an unclassified summary of its 2026 Cyber Strategy released on December 24. Secretary of War Pete Hegseth wrote that the department would no longer “remain in a defensive crouch” or measure success solely by the number of operations, but would instead assess the strategic impact on the Joint Force. He emphasized that the cyber domain is a warfighting domain and that the DoW would operate with “boldness, integration and lethality” to defend the homeland, deter aggression and prevail in conflict. The announcement comes amid growing concerns that adversaries are using cyber campaigns to steal U.S. technologies and to disrupt critical infrastructure. The strategy calls for integrating cyber capabilities across all warfighting domains, forging closer ties with private‑sector firms that own and operate digital infrastructure, and sharing cybersecurity responsibility among industry, academia, state and local governments, and the federal government.  \n\n## Key details  \nThe 2026 Cyber Strategy seeks to break what it describes as risk‑averse bureaucracy and historic treatment of cyber as a siloed IT function. It calls for the DoW to prioritize high‑impact, integrated outcomes that increase Joint Force lethality, expand presidential decision space, and create “insurmountable dilemmas” for adversaries. The plan includes forming closer relationships with private‑sector companies that own and operate digital infrastructure, and ensuring shared responsibility for cybersecurity across industry, academia, state and local government, and the federal government. The strategy also embraces new methods to confront cyber threats, imposes consequences on adversaries who attack U.S. systems, and continues collaboration with capable allies in cyberspace. In July 2025, media reports indicated that the Pentagon intended to allocate $1 billion for offensive cyber operations, though the funding bill did not specify the exact operations; TechCrunch noted that such operations can involve targeted hacks or the deployment of spyware. In May, the Pentagon announced that it had signed agreements with seven frontier AI companies to enable the deployment of their artificial‑intelligence capabilities on classified networks.  \n\n## Why it matters  \nThe shift reflects heightened geopolitical risk and a recognition that digital infrastructure is a critical component of national security. By moving from a reactive to an offensive posture, the DoW aims to deter adversaries who previously relied on stealthy theft of technology and disruptive attacks. The emphasis on integration across warfighting domains and partnerships with private‑sector owners of digital infrastructure signals a broader recognition that cyber capabilities are essential to modern military effectiveness. The planned $1 billion investment, if realized, would represent a substantial increase in funding for offensive cyber tools, potentially accelerating the development and deployment of new offensive techniques. The AI agreements suggest an effort to leverage advanced analytics and autonomous decision‑making to improve speed and precision in cyber operations. Together, these moves could reshape the cybersecurity landscape, increase demand for expertise across multiple sectors, and influence how other nations perceive U.S. cyber resilience and willingness to engage in offensive actions. The strategy’s focus on shared responsibility may also encourage greater collaboration between government and civilian entities, reinforcing the overall security of the nation’s digital ecosystem.",
+        "summaryMinutes": 3
+      }
+    ]
+  },
+  "funding": [
+    {
+      "id": "f-0-karta",
+      "company": "Karta",
+      "companySlug": "karta",
+      "round": "Series B",
+      "amount": "$50 million",
+      "sector": "fintech",
+      "leadInvestors": [
+        "Norwest"
+      ],
+      "location": "USA",
+      "date": "2026-12-09",
+      "sourceUrl": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/"
+    },
+    {
+      "id": "f-1-starlight",
+      "company": "Starlight",
+      "companySlug": "starlight",
+      "round": "Seed",
+      "amount": "$5.3 million",
+      "sector": "fintech",
+      "leadInvestors": [
+        "Castle Creek Launchpad"
+      ],
+      "date": "2026-12-21",
+      "sourceUrl": "https://finovate.com/starlight-raises-5-3-million-to-help-credit-union-members-secure-financial-assistance/"
+    }
+  ],
+  "rising": [],
+  "africa": [],
+  "ghana": [],
+  "bankLens": [
+    {
+      "type": "threat",
+      "headline": "Cybersecurity threats targeting financial institutions",
+      "explanation": "Rising cyberattacks are forcing banks to cancel holiday breaks for IT staff.",
+      "ideaSpark": [
+        "Enhanced holiday monitoring",
+        "Automated threat detection",
+        "Staff resilience planning"
+      ]
+    },
+    {
+      "type": "opportunity",
+      "headline": "AI-driven investment banking automation",
+      "explanation": "New tools like Model ML automate high-value banking tasks, increasing efficiency.",
+      "relatedItemId": "top-2-model-ml",
+      "ideaSpark": [
+        "Automated financial modeling",
+        "Real-time deal updates",
+        "AI-assisted presentation drafting"
+      ]
+    },
+    {
+      "type": "regulatory",
+      "headline": "Evolving data protection and capital rules",
+      "explanation": "New DIFC rules for AI and Fed capital requirements shape operational compliance.",
+      "ideaSpark": [
+        "AI compliance audits",
+        "Capital buffer optimization",
+        "Data localization strategies"
+      ]
+    }
+  ],
+  "quickLinks": [
+    {
+      "title": "Tangem completes post-quantum-protected Ethereum transaction",
+      "url": "https://thefintechtimes.com/crypto-digital-assets/tangem-completes-post-quantum-protected-ethereum-transaction",
+      "source": "The Fintech Times",
+      "sector": "fintech"
+    },
+    {
+      "title": "Tezos targets quantum-resistant mainnet by early 2027",
+      "url": "https://thefintechtimes.com/blockchain/tezos-targets-quantum-resistant-mainnet-early-2027",
+      "source": "The Fintech Times",
+      "sector": "fintech"
+    },
+    {
+      "title": "Citi wins SAMA licence to open full-service branch in Saudi Arabia",
+      "url": "https://thefintechtimes.com/banking/citi-wins-sama-licence-open-full-service-branch-saudi-arabia",
+      "source": "The Fintech Times",
+      "sector": "fintech"
+    },
+    {
+      "title": "Pepkor Secures Approval to Establish PlusB Bank Ahead of 2027 Launch",
+      "url": "https://paymentsafrika.com/pepkor-plusb-bank-approval/",
+      "source": "Payments Afrika",
+      "sector": "fintech"
+    },
+    {
+      "title": "CSG Forte Works to Restore Payments Platform After Weeklong Cyberattack Outage",
+      "url": "https://www.pymnts.com/cybersecurity/2026/csg-forte-works-restore-payments-platform-after-weeklong-cyberattack-outage/",
+      "source": "PYMNTS",
+      "sector": "fintech"
+    },
+    {
+      "title": "MoneyGram fined $5M over cyberattack",
+      "url": "https://www.bankingdive.com/news/moneygram-5-million-penalty-nydfs-cyberattack/886754/",
+      "source": "Banking Dive",
+      "sector": "fintech"
+    }
+  ],
+  "sourceStatus": [
+    {
+      "sourceKey": "ycombinator",
+      "name": "Y Combinator",
+      "status": "ok",
+      "itemsCount": 20,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z"
+    },
+    {
+      "sourceKey": "producthunt",
+      "name": "Product Hunt",
+      "status": "ok",
+      "itemsCount": 20,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z"
+    },
+    {
+      "sourceKey": "techcrunch",
+      "name": "TechCrunch",
+      "status": "ok",
+      "itemsCount": 20,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z"
+    },
+    {
+      "sourceKey": "crunchbase",
+      "name": "Crunchbase News",
+      "status": "ok",
+      "itemsCount": 10,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z"
+    },
+    {
+      "sourceKey": "trendhunter",
+      "name": "Trend Hunter",
+      "status": "ok",
+      "itemsCount": 20,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z"
+    },
+    {
+      "sourceKey": "eustartups",
+      "name": "EU-Startups",
+      "status": "ok",
+      "itemsCount": 10,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z"
+    },
+    {
+      "sourceKey": "springwise",
+      "name": "Springwise",
+      "status": "partial",
+      "itemsCount": 0,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z"
+    },
+    {
+      "sourceKey": "explodingtopics",
+      "name": "Exploding Topics",
+      "status": "error",
+      "itemsCount": 0,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z",
+      "notes": "HTTP 404 Not Found"
+    },
+    {
+      "sourceKey": "finextra",
+      "name": "Finextra",
+      "status": "error",
+      "itemsCount": 0,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z",
+      "notes": "HTTP 403 Forbidden"
+    },
+    {
+      "sourceKey": "sifted",
+      "name": "Sifted",
+      "status": "ok",
+      "itemsCount": 20,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z"
+    },
+    {
+      "sourceKey": "fintechfutures",
+      "name": "FinTech Futures",
+      "status": "error",
+      "itemsCount": 0,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z",
+      "notes": "HTTP 404 Not Found"
+    },
+    {
+      "sourceKey": "techcabal",
+      "name": "TechCabal",
+      "status": "ok",
+      "itemsCount": 10,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z"
+    },
+    {
+      "sourceKey": "disruptafrica",
+      "name": "Disrupt Africa",
+      "status": "ok",
+      "itemsCount": 10,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z"
+    },
+    {
+      "sourceKey": "techpoint",
+      "name": "Techpoint Africa",
+      "status": "error",
+      "itemsCount": 0,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z",
+      "notes": "HTTP 403 Forbidden"
+    },
+    {
+      "sourceKey": "techfocus24",
+      "name": "Techfocus24",
+      "status": "error",
+      "itemsCount": 0,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z",
+      "notes": "HTTP 415 Unsupported Media Type"
+    },
+    {
+      "sourceKey": "ghanaweb_business",
+      "name": "GhanaWeb Business & Tech",
+      "status": "error",
+      "itemsCount": 0,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z",
+      "notes": "HTTP 404 Not Found"
+    },
+    {
+      "sourceKey": "bankingdive",
+      "name": "Banking Dive",
+      "status": "ok",
+      "itemsCount": 10,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z"
+    },
+    {
+      "sourceKey": "paymentsdive",
+      "name": "Payments Dive",
+      "status": "ok",
+      "itemsCount": 10,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z"
+    },
+    {
+      "sourceKey": "americanbanker",
+      "name": "American Banker",
+      "status": "partial",
+      "itemsCount": 0,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z"
+    },
+    {
+      "sourceKey": "financialbrand",
+      "name": "The Financial Brand",
+      "status": "partial",
+      "itemsCount": 0,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z"
+    },
+    {
+      "sourceKey": "finovate",
+      "name": "Finovate",
+      "status": "ok",
+      "itemsCount": 12,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z"
+    },
+    {
+      "sourceKey": "fintechtimes",
+      "name": "The Fintech Times",
+      "status": "ok",
+      "itemsCount": 10,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z"
+    },
+    {
+      "sourceKey": "pymnts",
+      "name": "PYMNTS",
+      "status": "ok",
+      "itemsCount": 10,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z"
+    },
+    {
+      "sourceKey": "tearsheet",
+      "name": "Tearsheet",
+      "status": "ok",
+      "itemsCount": 10,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z"
+    },
+    {
+      "sourceKey": "techcrunch_fintech",
+      "name": "TechCrunch Fintech",
+      "status": "ok",
+      "itemsCount": 20,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z"
+    },
+    {
+      "sourceKey": "nfcw",
+      "name": "NFCW",
+      "status": "error",
+      "itemsCount": 0,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z",
+      "notes": "HTTP 415 Unsupported Media Type"
+    },
+    {
+      "sourceKey": "ledgerinsights",
+      "name": "Ledger Insights",
+      "status": "ok",
+      "itemsCount": 1,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z"
+    },
+    {
+      "sourceKey": "paymentsafrika",
+      "name": "Payments Afrika",
+      "status": "ok",
+      "itemsCount": 10,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z"
+    },
+    {
+      "sourceKey": "theverge",
+      "name": "The Verge",
+      "status": "ok",
+      "itemsCount": 10,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z"
+    },
+    {
+      "sourceKey": "venturebeat",
+      "name": "VentureBeat",
+      "status": "error",
+      "itemsCount": 0,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z",
+      "notes": "HTTP 429 Too Many Requests"
+    },
+    {
+      "sourceKey": "arstechnica",
+      "name": "Ars Technica",
+      "status": "ok",
+      "itemsCount": 20,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z"
+    },
+    {
+      "sourceKey": "wired",
+      "name": "WIRED",
+      "status": "ok",
+      "itemsCount": 20,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z"
+    },
+    {
+      "sourceKey": "restofworld",
+      "name": "Rest of World",
+      "status": "ok",
+      "itemsCount": 12,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z"
+    },
+    {
+      "sourceKey": "fed_press",
+      "name": "Federal Reserve Press Releases",
+      "status": "ok",
+      "itemsCount": 20,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z"
+    },
+    {
+      "sourceKey": "boe_news",
+      "name": "Bank of England News",
+      "status": "ok",
+      "itemsCount": 20,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z"
+    },
+    {
+      "sourceKey": "ecb_press",
+      "name": "European Central Bank Press",
+      "status": "ok",
+      "itemsCount": 15,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z"
+    },
+    {
+      "sourceKey": "fca_news",
+      "name": "FCA News",
+      "status": "ok",
+      "itemsCount": 20,
+      "lastFetchedAt": "2026-12-26T11:33:02.443Z"
+    }
+  ],
+  "promptVersion": "v2-live",
+  "modelInfo": "Gemini via Google AI Studio"
+}
